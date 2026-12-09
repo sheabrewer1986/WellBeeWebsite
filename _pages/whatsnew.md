@@ -16,27 +16,27 @@ This page keeps a record of what's changed with each release, so you can stay up
 This update makes it easier to see how your whole family is doing at a glance:
 
 **ADDED:**
-• Family Overview in the Today tab shows all family health issues and scheduled events in one unified view.
-• Summary card in User/Family Overview briefly summarises all issues and overdue events at a glance.
-• Family reminders can now be created which aren't tied to one specific person in the family.
-• Charts for diagnosis, appointment and observation counts now available in their Respective History views.
-• Filter appointment and observation charts by event or tag to pinpoint the data that you need.
-• A new Help view can be accessed from the Create Tab for assistance with creating each type of entry.
-• A new Data Management view in Settings where you can view your data at a glance as well as export or import your data.
-• Switch between light and dark mode with a manual toggle in Settings view.
-• Schedule family health summary notifications to be reminded tp update any and all ongoing health issues (Premium Feature).
+- Family Overview in the Today tab shows all family health issues and scheduled events in one unified view.
+- Summary card in User/Family Overview briefly summarises all issues and overdue events at a glance.
+- Family reminders can now be created which aren't tied to one specific person in the family.
+- Charts for diagnosis, appointment and observation counts now available in their Respective History views.
+- Filter appointment and observation charts by event or tag to pinpoint the data that you need.
+- A new Help view can be accessed from the Create Tab for assistance with creating each type of entry.
+- A new Data Management view in Settings where you can view your data at a glance as well as export or import your data.
+- Switch between light and dark mode with a manual toggle in Settings view.
+- Schedule family health summary notifications to be reminded tp update any and all ongoing health issues (Premium Feature).
 
 **IMPROVED:**
-• Scheduled card in Today tab also shows what's scheduled in the coming 3 days.
-• Scheduled items now have subtitles with more detail.
-• Slight redesign to injury, medication and diagnosis creation, simplifying the selection menus.
-• Redesigned, easier-to-use tag lists when creating observation or injury entries.
-• Smoother, faster Today and Diary views.
+- Scheduled card in Today tab also shows what's scheduled in the coming 3 days.
+- Scheduled items now have subtitles with more detail.
+- Slight redesign to injury, medication and diagnosis creation, simplifying the selection menus.
+- Redesigned, easier-to-use tag lists when creating observation or injury entries.
+- Smoother, faster Today and Diary views.
 
 **FIXED:**
-• Adding a temperature from History now starts with a blank entry.
-• Scheduled Medication notifications no longer disappear when you open the app, remaining until explicitly marked as taken or skipped.
-• After using Quick Add in Today tab, you're taken to the Diary to see your new entry
+- Adding a temperature from History now starts with a blank entry.
+- Scheduled Medication notifications no longer disappear when you open the app, remaining until explicitly marked as taken or skipped.
+- After using Quick Add in Today tab, you're taken to the Diary to see your new entry
 
 <br>
 
