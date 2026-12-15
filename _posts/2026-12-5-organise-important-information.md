@@ -115,7 +115,7 @@ Having this information written down can be particularly useful in an emergency,
 
   It’s a simple printable where you can record important details about your child, including medical information and emergency contacts. You can keep a copy somewhere accessible at home or share the relevant information with trusted caregivers.
 
-  **[Download your free Child Emergency Health Information Sheet](https://www.well-bee.co.uk/assets/resources/child-health-information.pdf)**
+  [Download your free Child Emergency Health Information Sheet](/assets/resources/child-health-information.pdf)
 </div>
 
 ## 6. Find a system that works for your family
