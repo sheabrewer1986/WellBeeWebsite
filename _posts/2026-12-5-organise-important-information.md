@@ -72,7 +72,7 @@ Rather than relying on memory, try keeping a simple record of:
 These records can also help when discussing recurring concerns with a healthcare professional.
 
 <div class="blogHighlight blogHighlight-yellow">
-  **You don’t need to document every little thing.**
+  You don’t need to document every little thing.
 
   Focus on information that you think might be useful later. Even a few consistent notes can help you build a clearer picture of what's been happening over time.
 </div>
@@ -111,8 +111,6 @@ This might include:
 Having this information written down can be particularly useful in an emergency, when there’s little time to search through paperwork or rely on memory.
 
 <div class="blogHighlight blogHighlight-yellow">
-  **A useful resource for parents**
-
   To help with this, I’ve created a free Child Emergency Health Information Sheet.
 
   It’s a simple printable where you can record important details about your child, including medical information and emergency contacts. You can keep a copy somewhere accessible at home or share the relevant information with trusted caregivers.
